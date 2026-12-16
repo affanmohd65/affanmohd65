@@ -4,7 +4,7 @@
 
 **Building intelligent systems that turn data into actionable insights and scalable AI applications.**
 
-Data Scientist with 2+ years of experience developing machine learning models, Generative AI applications, LLM-powered systems and production data workflows.
+Data Scientist with 3 years of experience developing machine learning models, Generative AI applications, LLM-powered systems and production data workflows.
 
 Experienced in the complete AI lifecycle, from data preparation, feature engineering and experimentation to model fine-tuning, evaluation, deployment and monitoring.
 
