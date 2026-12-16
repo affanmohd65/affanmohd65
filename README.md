@@ -149,20 +149,6 @@ I combine **Data Science, AI Engineering and Data Engineering** to build reliabl
 
 ---
 
-## 🏆 Achievements & Recognition
-
-- 🥇 Spot Award – Tata Consultancy Services (2026)
-- 🥇 On-the-Spot Award – Tata Consultancy Services (2024)
-
----
-
-## 🎓 Education
-
-**Bachelor of Engineering – Information Technology**
-
-Chandigarh University | 2020 – 2024
-
----
 
 ## 📈 GitHub Statistics
 
